@@ -142,5 +142,17 @@
     "titulo": "Taularen 4. kontrola / 4º control de la tabla",
     "fecha": "01/12/2026",
     "fecha_descubierto": "2026-11-25 16:13:34"
+  },
+  "Física_y_Química_Taularen_amaierako_kontrola_/_Control_final_de_la_tabla_09/12/2026": {
+    "materia": "Física y Química",
+    "titulo": "Taularen amaierako kontrola / Control final de la tabla",
+    "fecha": "09/12/2026",
+    "fecha_descubierto": "2026-12-02 12:30:13"
+  },
+  "Euskera_y_Literatura_AHOZKO_AURKEZPENAK_11/12/2026": {
+    "materia": "Euskera y Literatura",
+    "titulo": "AHOZKO AURKEZPENAK",
+    "fecha": "11/12/2026",
+    "fecha_descubierto": "2026-12-02 12:30:13"
   }
 }
