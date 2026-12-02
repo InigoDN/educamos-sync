@@ -725,4 +725,68 @@ DESCRIPTION:Recuerda planificar estudio para [Física y Química] (01/12/2
 TRIGGER:P0D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Física y Química] Taularen amaierako kontrola / Control final d
+ e la tabla
+DTSTART;TZID=Europe/Madrid:20261209T080500
+DTEND;TZID=Europe/Madrid:20261209T090000
+UID:Física_y_Química_Taularen_amaierako_kontrola_/_Control_final_de_la_t
+ abla_09/12/2026@educamos
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AVISO NUEVO EXAMEN: [Física y Química] para el 09/12/2026
+DTSTART;TZID=Europe/Madrid:20261202T183000
+DTEND;TZID=Europe/Madrid:20261202T190000
+UID:aviso_hoy_Física_y_Química_Taularen_amaierako_kontrola_/_Control_fin
+ al_de_la_tabla_09/12/2026@educamos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuevo examen publicado: [Física y Química] el 09/12/2026
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RECORDATORIO PLANIFICAR: Examen [Física y Química] (09/12/2026)
+DTSTART;TZID=Europe/Madrid:20261203T163000
+DTEND;TZID=Europe/Madrid:20261203T170000
+UID:aviso_manana_Física_y_Química_Taularen_amaierako_kontrola_/_Control_
+ final_de_la_tabla_09/12/2026@educamos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recuerda planificar estudio para [Física y Química] (09/12/2
+ 026)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Euskera y Literatura] AHOZKO AURKEZPENAK
+DTSTART;TZID=Europe/Madrid:20261211T080500
+DTEND;TZID=Europe/Madrid:20261211T090000
+UID:Euskera_y_Literatura_AHOZKO_AURKEZPENAK_11/12/2026@educamos
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AVISO NUEVO EXAMEN: [Euskera y Literatura] para el 11/12/2026
+DTSTART;TZID=Europe/Madrid:20261202T183000
+DTEND;TZID=Europe/Madrid:20261202T190000
+UID:aviso_hoy_Euskera_y_Literatura_AHOZKO_AURKEZPENAK_11/12/2026@educamos
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nuevo examen publicado: [Euskera y Literatura] el 11/12/2026
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RECORDATORIO PLANIFICAR: Examen [Euskera y Literatura] (11/12/2026
+ )
+DTSTART;TZID=Europe/Madrid:20261203T163000
+DTEND;TZID=Europe/Madrid:20261203T170000
+UID:aviso_manana_Euskera_y_Literatura_AHOZKO_AURKEZPENAK_11/12/2026@educam
+ os
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Recuerda planificar estudio para [Euskera y Literatura] (11/12
+ /2026)
+TRIGGER:P0D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
