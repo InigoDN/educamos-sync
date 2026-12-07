@@ -221,8 +221,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Física y Química] Control 1 de la tabla periódica
-DTSTART;TZID=Europe/Madrid:20261027T110500
-DTEND;TZID=Europe/Madrid:20261027T120000
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
 UID:Física_y_Química_Control_1_de_la_tabla_periódica_27/10/2026@educamo
  s
 END:VEVENT
@@ -317,8 +317,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Física y Química] 2.Unitatearen azterketa/ Examen de la 2ª uni
  dad
-DTSTART;TZID=Europe/Madrid:20261110T110500
-DTEND;TZID=Europe/Madrid:20261110T120000
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
 UID:Física_y_Química_2.Unitatearen_azterketa/_Examen_de_la_2ª_unidad_10
  /11/2026@educamos
 END:VEVENT
@@ -532,8 +532,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Física y Química] Taularen 3.kontrola / Control 3 de la tabla p
  eriódica
-DTSTART;TZID=Europe/Madrid:20261124T110500
-DTEND;TZID=Europe/Madrid:20261124T120000
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
 UID:Física_y_Química_Taularen_3.kontrola_/_Control_3_de_la_tabla_periód
  ica_24/11/2026@educamos
 END:VEVENT
@@ -626,8 +626,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Lengua extranjera: Inglés] UNIT 2 EXAM
-DTSTART;TZID=Europe/Madrid:20261201T090000
-DTEND;TZID=Europe/Madrid:20261201T095500
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
 UID:Lengua_extranjera:_Inglés_UNIT_2_EXAM_01/12/2026@educamos
 END:VEVENT
 BEGIN:VEVENT
@@ -695,8 +695,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Física y Química] Taularen 4. kontrola / 4º control de la tabl
  a
-DTSTART;TZID=Europe/Madrid:20261201T110500
-DTEND;TZID=Europe/Madrid:20261201T120000
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
 UID:Física_y_Química_Taularen_4._kontrola_/_4º_control_de_la_tabla_01/1
  2/2026@educamos
 END:VEVENT
